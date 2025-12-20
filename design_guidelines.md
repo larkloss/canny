@@ -1,90 +1,100 @@
-# Canny Landing Page - Design Guidelines
+# Canny Design Guidelines - Zen/Minimal Style
 
-## Design Approach
-**Reference-Based:** Gleap.io aesthetic with bold typography, floating UI elements, clean layouts, and vibrant gradients. Balance playful energy with professional credibility.
+## Design Philosophy
+A calm, airy, and refined aesthetic inspired by Gleap.io and Manus.im. Emphasizes whitespace, elegant typography, and soft pastel accents. The design feels sophisticated yet approachable.
+
+## Color Palette
+
+### Light Mode
+- **Background**: Warm cream/off-white (#F4F2F0 / 32 12% 95%)
+- **Foreground**: Pure black (#000000)
+- **Card**: Slightly lighter cream (#FAF9F7)
+- **Border**: Subtle warm gray (rgba(0,0,0,0.08))
+- **Primary**: Soft cyan (#91E0FF) - used sparingly for highlights
+- **Accent**: Soft lavender/pink (#F1CCFF) - used for decorative touches
+- **Muted**: Warm gray for secondary text
+
+### Dark Mode
+- **Background**: Deep charcoal (#0F0F0F)
+- **Foreground**: Off-white (#F5F5F5)
+- **Card**: Slightly lighter charcoal (#1A1A1A)
+- **Primary**: Soft cyan (#91E0FF)
+- **Accent**: Soft lavender (#F1CCFF)
 
 ## Typography
-- **Headings:** Bold sans-serif, extra-large sizes (text-5xl to text-7xl), creative word-splitting (e.g., "PredictAI-ble")
-- **Body:** Clean sans-serif (text-base to text-lg), high readability
-- **Emphasis:** Use font weight variations and size jumps for hierarchy
 
-## Layout System
-- **Spacing:** Tailwind units of 4, 6, 8, 12, 16, 20, 24 for consistent rhythm
-- **Containers:** max-w-7xl for main content, max-w-4xl for text-heavy sections
-- **Sections:** Generous py-16 to py-24 vertical padding between major sections
+### Font Families
+- **Headings**: Serif font (Playfair Display, Georgia, serif) - elegant, refined
+- **Body**: Clean sans-serif (Inter, system-ui, sans-serif) - readable, modern
 
-## Color Strategy (Provided Later)
-Design assumes vibrant purple/violet primary gradient with gold/amber accents against clean white background.
+### Font Sizes
+- **Hero H1**: 48-62px (responsive with clamp)
+- **Section H2**: 36-48px
+- **Body**: 16-18px
+- **Small/Caption**: 14px
 
-## Component Library
+### Text Treatment
+- Headings use tight letter-spacing (-0.02em)
+- Body text uses relaxed line-height (1.6-1.8)
+- Minimal use of bold - rely on size and color for hierarchy
 
-### Hero Section
-- Full-width hero with large headline (split creative words)
-- Subheadline explaining value proposition
-- Primary CTA button (prominent, gradient background blur effect)
-- **Floating Feature Pills:** 4-6 animated badges positioned around hero content (icons + short text)
-- **Hero Image:** Abstract UI mockup showing chat interface with market cards and insight visualizations positioned right side or background
+## Spacing & Layout
 
-### Logo Bar
-- Horizontal scrolling/grid of partner/platform logos (Polymarket, Kalshi, Metaculus, PredictIt)
-- Subtle grayscale with hover color transition
+### Principles
+- Generous whitespace - let content breathe
+- Maximum content width: 1152px (max-w-6xl)
+- Section padding: py-20 to py-24
+- Consistent gap patterns: 4, 8, 12, 16, 24, 32, 48, 64px
 
-### How It Works (3-Step Flow)
-- Three cards in horizontal layout (grid-cols-1 md:grid-cols-3)
-- Large numbered badges or icons
-- Step title + description
-- Visual flow indicators (arrows/lines between steps)
+### Cards & Containers
+- Border radius: 8px (rounded-lg) for most elements
+- Pill shapes for buttons and badges (rounded-full)
+- Subtle shadows: 0 8px 24px rgba(0,0,0,0.06)
+- Very thin borders: 1px solid with low opacity
 
-### Feature Showcase (Tabbed Interface)
-- Tab navigation at top
-- Content area shows feature details with icon, headline, description, and supporting visual
-- Smooth tab transitions
+## Components
 
-### Comparison Table
-- 5 columns: Feature name + 4 comparison options
-- Checkmarks, X marks, warning icons for quick scanning
-- Alternating row backgrounds for readability
-- Sticky header on scroll
+### Buttons
+- Primary: Soft dark background with white text, pill-shaped
+- Ghost: Transparent with subtle border, pill-shaped
+- Keep padding generous but not excessive
 
-### Use Case Cards
-- Grid layout (grid-cols-1 md:grid-cols-2 lg:grid-cols-4)
-- Each card: emoji/icon, profession title, description
-- Subtle hover lift effect
+### Cards
+- Flat design with subtle border
+- No heavy shadows
+- Clean, minimal internal padding (p-6 to p-8)
 
-### Testimonials
-- Card-based layout with rounded corners
-- User avatar (circular), quote text, name, profession
-- Optional profit indicator or metric badge
-- Grid or carousel presentation
+### Badges/Pills
+- Thin outline style
+- Subtle background (bg-muted or transparent)
+- Small, understated
 
-### Final CTA Section
-- Centered, bold headline
-- Email input + CTA button (inline form)
-- Trust badges below (no credit card, free trial, etc.)
+### Feature Tabs
+- Icon + label horizontal layout
+- Simple underline or subtle background for active state
+- Clean, evenly spaced
 
-### Footer
-- Multi-column layout with link groups
-- Social icons
-- Tagline/description
+## Visual Effects
 
-## Images
-- **Hero Image (Required):** Large abstract UI mockup showing Canny's chat interface with colorful market cards, profit indicators, and insight visualizations. Position on right half or as background overlay. Should feel modern, dimensional, with subtle glow effects.
-- **Feature Visuals:** Smaller UI screenshots or abstract illustrations for tabbed feature showcase
-- **Avatar Images:** Circular user photos for testimonial cards
+### What to Avoid
+- Heavy gradients
+- Neon colors
+- Blur orbs/glows
+- Excessive animations
+- Drop shadows
 
-## Animations & Interactions
-- **Minimal Animations:** Subtle floating effect on hero feature pills, smooth tab transitions
-- **Hover States:** Gentle lift on cards (translate-y), scale on logos
-- **No Complex Scroll Animations:** Keep page snappy and professional
+### What to Use
+- Subtle hover transitions (opacity, slight translate)
+- Clean dividers
+- Soft, natural shadows where needed
+- Static, refined decorative elements
 
-## Navigation
-- Sticky header with logo left, nav links center, CTA button right
-- Clean, minimal design that doesn't compete with content
-- Transparent background with blur when scrolling
+## Imagery
+- Product screenshots with natural, soft shadows
+- Clean mockups on cream backgrounds
+- Minimal iconography using line-style icons
 
-## Accessibility
-- High contrast text throughout
-- Clear focus states on interactive elements
-- Semantic HTML structure with proper headings
-
-This design balances Gleap's playful, modern energy with the credibility needed for a financial prediction tool. Feature-rich sections showcase value comprehensively while maintaining visual cohesion through consistent spacing, typography hierarchy, and strategic use of gradients and floating elements.
+## Interaction States
+- Hover: Subtle opacity change or slight elevation
+- Active: Gentle press effect
+- Focus: Clean ring outline matching primary color

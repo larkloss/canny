@@ -1,0 +1,114 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "sans-serif",
+      "count": 85
+    },
+    {
+      "family": "Arial",
+      "count": 81
+    },
+    {
+      "family": "Switzer",
+      "count": 67
+    },
+    {
+      "family": "PP Editorial New",
+      "count": 4
+    },
+    {
+      "family": "Georgia",
+      "count": 4
+    },
+    {
+      "family": "system-ui",
+      "count": 2
+    },
+    {
+      "family": "Segoe UI",
+      "count": 2
+    },
+    {
+      "family": "Roboto",
+      "count": 2
+    },
+    {
+      "family": "Helvetica",
+      "count": 2
+    },
+    {
+      "family": "Apple Color Emoji",
+      "count": 2
+    }
+  ],
+  "colors": {
+    "primary": "#91E0FF",
+    "accent": "#F1CCFF",
+    "background": "#F4F2F0",
+    "textPrimary": "#000000",
+    "link": "#F1CCFF"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Arial",
+      "heading": "PP Editorial New"
+    },
+    "fontStacks": {
+      "body": [
+        "Arial",
+        "sans-serif"
+      ],
+      "heading": [
+        "PP Editorial New",
+        "Georgia",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "Switzer",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "62px",
+      "h2": "48px",
+      "body": "14px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "8px"
+  },
+  "components": {},
+  "images": {
+    "logo": "File saved at: attached_assets/logo.svg",
+    "favicon": "File saved at: attached_assets/favicon.png",
+    "ogImage": "File saved at: attached_assets/ogImage.png"
+  },
+  "__framework_hints": [],
+  "__llm_logo_reasoning": {
+    "selectedIndex": 2,
+    "reasoning": "Logo rejected: Red flags detected (small square icon). Strong indicators: variant bonus (+8), header logo linking to homepage, header location, visible, highest logo on page, alt matches logo/brand, src contains logo, class contains logo, src contains brand name \"Gleap\", reasonable size, small square icon (likely UI icon, heavy penalty). Score: 122 (clear winner by 72 points)",
+    "confidence": 0.9,
+    "rejected": true
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "secondary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "confidence": 0
+  },
+  "confidence": {
+    "buttons": 0,
+    "colors": 0,
+    "overall": 0
+  }
+}
