@@ -36,7 +36,7 @@ import {
   Compass,
   BookOpen
 } from "lucide-react";
-import { FaLinkedin, FaTwitter, FaGithub } from "react-icons/fa";
+import { FaXTwitter, FaGithub } from "react-icons/fa6";
 
 function Navigation() {
   const [scrolled, setScrolled] = useState(false);
@@ -600,13 +600,10 @@ function Footer() {
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-border">
-          <p className="text-sm text-muted-foreground">2024 Canny. All rights reserved.</p>
+          <p className="text-sm text-muted-foreground">2025 Canny. All rights reserved.</p>
           <div className="flex items-center gap-4">
-            <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="social-twitter">
-              <FaTwitter className="w-4 h-4" />
-            </a>
-            <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="social-linkedin">
-              <FaLinkedin className="w-4 h-4" />
+            <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="social-x">
+              <FaXTwitter className="w-4 h-4" />
             </a>
             <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="social-github">
               <FaGithub className="w-4 h-4" />
