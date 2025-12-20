@@ -619,7 +619,6 @@ export default function LandingPage() {
         <LogoBar />
         <HowItWorksSection />
         <FeatureShowcase />
-        <ComparisonTable />
         <CTASection />
       </main>
       <Footer />
