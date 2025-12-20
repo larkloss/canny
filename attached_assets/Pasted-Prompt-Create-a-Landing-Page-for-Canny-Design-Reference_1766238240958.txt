@@ -1,0 +1,90 @@
+Prompt: Create a Landing Page for Canny
+Design Reference: https://www.gleap.io/
+Create a modern, clean SaaS landing page for Canny — an AI-powered prediction market assistant that helps users monetize their personal knowledge and expertise.
+
+Brand Overview
+Product Name: Canny
+Tagline: "Turn What You Know Into What You Earn"
+Value Proposition: Canny is a conversational AI web app that helps users discover profitable opportunities on prediction markets (Polymarket, Kalshi, etc.) by uncovering insights from their own life experience, professional expertise, and domain knowledge through natural LLM-powered conversations.
+
+Visual Style Requirements (Match Gleap.io)
+
+Typography: Bold, modern sans-serif headlines. Use creative word-splitting like Gleap's "beAI-powered" — consider something like "PredictAIble Income" or "Your Knowledge, Your Edge"
+Color Palette: Clean white background with vibrant accent colors (suggest a primary purple/violet gradient to convey intelligence + a secondary gold/amber for the "profit/reward" theme)
+Layout Elements:
+
+Floating feature badges/pills around the hero section
+Trust logos section ("Powered by" showing Polymarket, Kalshi logos)
+Comparison table (Canny vs. Manual Research vs. Generic AI)
+Tabbed feature showcase
+Testimonial cards with user avatars
+Clean sticky navigation with CTA button
+
+
+Imagery: Abstract UI mockups showing chat interface, market cards, profit indicators, and insight visualizations
+
+
+Page Structure
+1. Hero Section
+
+Headline: "Your AI-Powered Prediction Market Edge"
+Subheadline: "Discover which prediction markets match your unique knowledge. Chat with Canny to uncover hidden alpha from your career, hobbies, and life experience."
+CTA: "Start Finding Your Edge — Free"
+Feature pills floating around: "🎯 Personalized Insights" / "💬 Conversational AI" / "📈 Multi-Market Support" / "🔍 Knowledge Mining"
+
+2. Logo Bar
+
+"Works with leading prediction markets"
+Logos: Polymarket, Kalshi, Metaculus, PredictIt
+
+3. How It Works Section
+Three-step visual flow:
+
+Chat — "Tell Canny about your expertise, interests, and what you follow closely"
+Discover — "AI analyzes thousands of markets to find where your knowledge gives you an edge"
+Profit — "Get personalized market recommendations with confidence scores and reasoning"
+
+4. Feature Showcase (Tabbed)
+
+Knowledge Mining: "Canny asks smart questions to surface expertise you didn't know was valuable"
+Market Matching: "Real-time scanning across Polymarket, Kalshi, and more"
+Edge Analysis: "See exactly why your background gives you an information advantage"
+Portfolio Tracking: "Monitor your predictions and learn from outcomes"
+
+5. Comparison Table
+FeatureCannyManual ResearchGeneric ChatGPTPersonalized market discovery✅❌❌Real-time market data✅⚠️ Slow❌Knowledge-to-edge mapping✅❌❌Multi-platform support✅⚠️ Manual❌Conversational interface✅❌✅
+6. Use Case Cards
+
+"🏥 Healthcare Professional" — "Leverage your clinical knowledge on health policy and pharma markets"
+"💻 Tech Insider" — "Your industry knowledge predicts product launches and regulatory moves"
+"🏈 Sports Enthusiast" — "Deep fan knowledge translates to sports prediction edge"
+"🌍 Regional Expert" — "Local knowledge beats distant analysts on geopolitical events"
+
+7. Testimonials
+Design testimonial cards with:
+
+User avatar
+Quote about discovering unexpected profitable markets
+Username + profession
+Profit/win indicator (optional)
+
+8. CTA Section
+
+Headline: "Your Knowledge Is Already Valuable. Start Profiting From It."
+Email signup or "Get Started Free" button
+Trust elements: "No credit card required" / "Works with your existing accounts"
+
+9. Footer
+
+Links: Product, Pricing, Blog, FAQ, Terms, Privacy
+Social links
+"Built for prediction market enthusiasts"
+
+
+Technical Notes
+
+Build as a React + Tailwind CSS single-page application
+Responsive design (mobile-first)
+Smooth scroll animations
+Subtle hover effects on cards and buttons
+Consider Framer Motion for micro-interactions
