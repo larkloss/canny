@@ -73,7 +73,6 @@ function Navigation() {
           <div className="hidden md:flex items-center gap-8">
             <a href="#how-it-works" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-how-it-works">How It Works</a>
             <a href="#features" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-features">Features</a>
-            <a href="#use-cases" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-use-cases">Use Cases</a>
           </div>
 
           <div className="flex items-center gap-3">
@@ -94,7 +93,6 @@ function Navigation() {
             <div className="flex flex-col gap-4">
               <a href="#how-it-works" className="text-sm text-muted-foreground hover:text-foreground transition-colors">How It Works</a>
               <a href="#features" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Features</a>
-              <a href="#use-cases" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Use Cases</a>
               <Button className="w-full rounded-full sm:hidden" data-testid="button-get-started-mobile">Sign up</Button>
             </div>
           </div>
@@ -622,7 +620,6 @@ export default function LandingPage() {
         <HowItWorksSection />
         <FeatureShowcase />
         <ComparisonTable />
-        <UseCasesSection />
         <CTASection />
       </main>
       <Footer />
