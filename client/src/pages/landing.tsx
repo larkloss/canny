@@ -159,14 +159,12 @@ function HeroSection() {
                     <Sparkles className="w-3 h-3" />
                   </div>
                   <div>
-                    <p className="text-xs font-medium">Kai</p>
-                    <p className="text-[10px] text-muted-foreground">Our bot will reply instantly</p>
+                    <p className="text-xs font-medium">User</p>
                   </div>
                   <X className="w-3 h-3 ml-auto text-muted-foreground" />
                 </div>
                 <div className="space-y-2 text-xs">
-                  <p><span className="font-medium">Team:</span> $149 / month, includes advanced AI capabilities for larger volumes.</p>
-                  <p><span className="font-medium">Enterprise:</span> Starting at $499 / month, tailored for enterprise customers.</p>
+                  <p><span className="font-medium">Based on what you watched on YouTube last week, you might have an edge on these 3 Kalshi markets. </span></p>
                 </div>
               </div>
             </div>
