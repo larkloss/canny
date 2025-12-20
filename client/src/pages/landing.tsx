@@ -507,9 +507,7 @@ function CTASection() {
     <section className="py-24 bg-card/50">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-3xl sm:text-4xl font-serif mb-4">
-          Start profiting from
-          <br />
-          your knowledge today
+          Monetize Your Edge Today
         </h2>
         <p className="text-muted-foreground mb-8 max-w-lg mx-auto">
           Join thousands of experts who are monetizing their unique knowledge through AI-powered prediction market insights.
