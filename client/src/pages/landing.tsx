@@ -74,7 +74,6 @@ function Navigation() {
             <a href="#how-it-works" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-how-it-works">How It Works</a>
             <a href="#features" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-features">Features</a>
             <a href="#use-cases" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-use-cases">Use Cases</a>
-            <a href="#testimonials" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-testimonials">Testimonials</a>
           </div>
 
           <div className="flex items-center gap-3">
@@ -96,7 +95,6 @@ function Navigation() {
               <a href="#how-it-works" className="text-sm text-muted-foreground hover:text-foreground transition-colors">How It Works</a>
               <a href="#features" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Features</a>
               <a href="#use-cases" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Use Cases</a>
-              <a href="#testimonials" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Testimonials</a>
               <Button className="w-full rounded-full sm:hidden" data-testid="button-get-started-mobile">Sign up</Button>
             </div>
           </div>
@@ -153,11 +151,11 @@ function HeroSection() {
         </div>
 
         {/* Hero Image Area */}
-        <div className="mt-12 relative">
-          <div className="bg-gradient-to-b from-[hsl(var(--accent)/0.15)] to-[hsl(var(--highlight)/0.1)] rounded-2xl overflow-hidden aspect-[16/9] max-w-4xl mx-auto">
-            <div className="w-full h-full flex items-end justify-center p-6">
+        <div className="mt-12">
+          <div className="bg-gradient-to-b from-[hsl(var(--accent)/0.15)] to-[hsl(var(--highlight)/0.1)] rounded-2xl overflow-hidden aspect-[16/9] max-w-4xl mx-auto relative">
+            <div className="w-full h-full flex items-end justify-end p-6 pb-16">
               {/* Chat Preview Card */}
-              <div className="bg-card border border-border rounded-xl shadow-lg p-4 max-w-xs ml-auto">
+              <div className="bg-card border border-border rounded-xl shadow-lg p-4 max-w-xs">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="w-6 h-6 rounded-full bg-accent flex items-center justify-center">
                     <Sparkles className="w-3 h-3" />
@@ -174,13 +172,13 @@ function HeroSection() {
                 </div>
               </div>
             </div>
-          </div>
-          
-          {/* Floating Input */}
-          <div className="absolute bottom-8 left-1/2 -translate-x-1/2 bg-card border border-border rounded-full px-4 py-2 shadow-lg flex items-center gap-3 w-64">
-            <span className="text-sm text-muted-foreground">Ask me anything...</span>
-            <div className="w-6 h-6 rounded-full bg-muted flex items-center justify-center ml-auto">
-              <ArrowRight className="w-3 h-3" />
+            
+            {/* Input inside the container */}
+            <div className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-card border border-border rounded-full px-4 py-2 shadow-lg flex items-center gap-3 w-64">
+              <span className="text-sm text-muted-foreground">Ask me anything...</span>
+              <div className="w-6 h-6 rounded-full bg-muted flex items-center justify-center ml-auto">
+                <ArrowRight className="w-3 h-3" />
+              </div>
             </div>
           </div>
         </div>
@@ -631,7 +629,6 @@ export default function LandingPage() {
         <FeatureShowcase />
         <ComparisonTable />
         <UseCasesSection />
-        <TestimonialsSection />
         <CTASection />
       </main>
       <Footer />
